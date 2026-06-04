@@ -1,0 +1,18 @@
+{
+    "name": "CoopBotPartner",
+    "namespace": "BlackTriangle",
+    "version_number": "0.1.0",
+    "website_url": "https://github.com/HelpFreedom/brotato-coop-bot-partner",
+    "description": "Local co-op mod that turns Player 2 into an autonomous AI partner. Bot auto-joins, picks a character, plays its slot — movement, shop, level-ups — alongside you. All 64 base + DLC characters supported.",
+    "dependencies": [],
+    "extra": {
+        "godot": {
+            "authors": ["Black Triangle"],
+            "compatible_mod_loader_version": ["6.0.0", "6.1.0", "6.3.0"],
+            "compatible_game_version": ["1.1.15.4", "1.1.15.3", "1.1.15.2", "1.1.15.1", "1.1.15"],
+            "incompatibilities": [],
+            "load_before": [],
+            "tags": ["Quality of Life", "AI", "Coop"]
+        }
+    }
+}
