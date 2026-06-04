@@ -2,6 +2,7 @@
 
 [Русская версия →](README.ru.md)
 
+[![Steam Workshop](https://img.shields.io/badge/Steam_Workshop-Subscribe-1b2838?logo=steam&logoColor=white)](https://steamcommunity.com/sharedfiles/filedetails/?id=3738502567)
 [![License: GPL-3.0](https://img.shields.io/badge/License-GPL_3.0-blue.svg)](LICENSE)
 
 ![preview](preview.png)
@@ -11,6 +12,8 @@ during local co-op. You play your own character with your own input
 device — the bot drives the other slot: movement, dodging, shop, level-up
 picks, crates. Sit down for a couch-style run without needing a second
 human.
+
+**→ Subscribe on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3738502567)**
 
 ![demo](demo.gif)
 
@@ -35,8 +38,9 @@ human.
 
 ## How to use
 
-1. Subscribe in Steam Workshop *(once published — for now, grab the
-   release zip from this repo and drop it in `<Brotato>/mods/`)*.
+1. **[Subscribe on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3738502567)**
+   *(or grab the latest release zip from this repo and drop it in
+   `<Brotato>/mods/`)*.
 2. Make sure **ModLoader** is installed and enabled.
 3. From the main menu enable **Co-op Bot Partner** under *Mods*.
 4. Hit *Play* → on the character-select screen, toggle the **Co-op**
@@ -88,7 +92,7 @@ Same engine, runs solo on D6.
 ## Issues and feedback
 
 - Open an issue on [GitHub](https://github.com/HelpFreedom/brotato-coop-bot-partner/issues).
-- Or post in the Workshop comments once the mod is published.
+- Or post in the Workshop comments.
 
 ## Contributors
 

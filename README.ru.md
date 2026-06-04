@@ -2,6 +2,7 @@
 
 [English version →](README.md)
 
+[![Steam Workshop](https://img.shields.io/badge/Steam_Workshop-Подписаться-1b2838?logo=steam&logoColor=white)](https://steamcommunity.com/sharedfiles/filedetails/?id=3738502567)
 [![Лицензия: GPL-3.0](https://img.shields.io/badge/License-GPL_3.0-blue.svg)](LICENSE)
 
 ![preview](preview.png)
@@ -11,6 +12,8 @@ AI-напарника** в локальном coop-режиме. Ты играе
 своим устройством — бот рулит другим слотом: движение, уклонения,
 магазин, level-up, сундуки. Запускай couch-стайл забег без необходимости
 второго живого человека.
+
+**→ Подписаться в [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3738502567)**
 
 ![демо](demo.gif)
 
@@ -35,8 +38,9 @@ AI-напарника** в локальном coop-режиме. Ты играе
 
 ## Как использовать
 
-1. Подпишись в Steam Workshop *(когда мод там опубликуют — пока что
-   возьми release-zip из этого репозитория и положи в `<Brotato>/mods/`)*.
+1. **[Подпишись в Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3738502567)**
+   *(или возьми release-zip из этого репозитория и положи в
+   `<Brotato>/mods/`)*.
 2. Убедись, что **ModLoader** установлен и включён.
 3. В главном меню активируй **Co-op Bot Partner** в разделе *Mods*.
 4. *Play* → на экране выбора персонажа включи галку **Coop**.
@@ -90,7 +94,7 @@ AI-напарника** в локальном coop-режиме. Ты играе
 ## Баги и обратная связь
 
 - Открой issue на [GitHub](https://github.com/HelpFreedom/brotato-coop-bot-partner/issues).
-- Или напиши в комментариях к моду в Workshop когда мод там окажется.
+- Или напиши в комментариях к моду в Workshop.
 
 ## Авторы
 
